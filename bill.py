@@ -1,4 +1,5 @@
 menu = {"idli": 10, "dosa": 40, "vada": 12, "pongal": 35}
+menu = {"idli": 10, "dosa": 40, "vada": 12, "pongal": 35}
 
 def make_bill(order):
     total = 0
